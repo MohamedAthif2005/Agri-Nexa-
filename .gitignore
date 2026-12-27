@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+venv/
+.pytest_cache/
+
+# Trained ML artifacts and datasets
+backend/models/*
+!backend/models/.gitkeep
+backend/data/
+/PlantVillage/data.zip
+/PlantVillage/.cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Editors
+.vscode/
+.idea/
