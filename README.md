@@ -1,6 +1,6 @@
 # AgriNexa — AI Crop Disease Detection
 
-A crop-leaf screening feature with a FastAPI inference API and React/Tailwind web UI. By default, the API downloads and runs a published MobileNetV2 checkpoint already fine-tuned on PlantVillage; you do **not** need to run the local training script to try detection. The first API prediction downloads the checkpoint once into `backend/models/huggingface-cache` on E:. Later starts reuse that cache. If locally trained Keras artifacts exist, the API prefers those instead.
+A crop-leaf screening feature with a FastAPI inference API and React/Tailwind web UI. The interface supports English and Tamil, including prediction labels and available disease guidance. By default, the API downloads and runs a published MobileNetV2 checkpoint already fine-tuned on PlantVillage; you do **not** need to run the local training script to try detection. The first API prediction downloads the checkpoint once into `backend/models/huggingface-cache` on E:. Later starts reuse that cache. If locally trained Keras artifacts exist, the API prefers those instead.
 
 ## Requirements
 
